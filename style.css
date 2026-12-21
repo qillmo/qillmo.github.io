@@ -1,0 +1,133 @@
+:root {
+  --ink: #19171b;
+  --muted: #504b50;
+  --line: #cfd8d5;
+  --accent: #a42922;
+  --paper: #ffffff;
+  --desk: #e6ebe9;
+  --rail: 9.5rem;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--desk);
+  color: var(--ink);
+  font: 400 1rem/1.65 "IBM Plex Sans Thai", "Leelawadee UI", "Noto Sans Thai", Tahoma, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.sheet {
+  max-width: 56rem;
+  margin: 2.5rem auto;
+  padding: 3.5rem;
+  background: var(--paper);
+}
+
+/* หัวกระดาษ */
+.top { display: flow-root; padding-bottom: 1.5rem; border-bottom: 3px solid var(--accent); }
+/* รูปเป็นพื้นหลังโปร่งใสขอบแดง จึงวางบนพื้นเข้ม และครอบให้เห็นหน้ากับไหล่ */
+.photo { float: right; width: 9.5rem; height: 11rem; margin-left: 1.5rem; overflow: hidden; border-radius: 6px; background: #0b0b0f; }
+.photo img { display: block; width: 140.6%; max-width: none; height: auto; margin-left: -14.8%; }
+h1 { font-size: 2.5rem; font-weight: 700; line-height: 1.35; }
+.latin { font-size: 1.125rem; color: var(--muted); }
+.role { font-size: 1.25rem; font-weight: 500; color: var(--accent); }
+.contact { display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; margin-top: .75rem; list-style: none; }
+.contact a { color: inherit; }
+
+/* แต่ละหัวข้อ: ซ้ายเป็นหัวข้อหรือปี ขวาเป็นเนื้อหา */
+.row { display: grid; grid-template-columns: var(--rail) minmax(0, 1fr); gap: 0 1.5rem; }
+section { margin-top: 2rem; }
+h2 { font-size: 1.0625rem; font-weight: 700; line-height: 1.6; color: var(--accent); }
+h3 { font-size: 1.125rem; font-weight: 600; line-height: 1.5; }
+h3 small { margin-left: .5rem; font-size: .9375rem; font-weight: 400; color: var(--muted); white-space: nowrap; }
+
+.summary p + p { margin-top: .5rem; }
+
+.skills { display: grid; grid-template-columns: 10.5rem minmax(0, 1fr); gap: .25rem 1rem; }
+dt { font-weight: 600; }
+
+.jobs { padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.job { margin-top: 1.25rem; }
+.when { font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.7; }
+.when span { display: block; font-size: .9375rem; font-weight: 400; color: var(--muted); }
+.title { color: var(--muted); }
+.job ul { margin-top: .375rem; padding-left: 1.125rem; }
+.job li { margin-top: .25rem; }
+.job li::marker { color: var(--accent); }
+.job b { font-weight: 600; }
+.tech { margin-top: .375rem; font-size: .9375rem; color: var(--muted); }
+
+.jobs + .row { padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.projects .tech { margin-top: 0; }
+.projects h3 + p ~ h3 { margin-top: .75rem; }
+
+
+nav { display:none }
+.contact a { text-underline-offset:.22em }
+@media screen {
+  :root {
+    --desk:#0b0a0e; --paper:transparent; --ink:#f5f0ef;
+    --muted:#b6adb2; --line:#332d34; --accent:#ff5146; --rail:12rem;
+  }
+  body { padding:0 6vw; line-height:1.75 }
+  nav,.sheet { max-width:66rem; margin:auto; padding:0 }
+  nav { display:flex; align-items:center; justify-content:space-between; padding:1.3rem 0; border-bottom:1px solid var(--line) }
+  nav a { font:1.45rem Anton,Impact,sans-serif; color:inherit; text-decoration:none }
+  nav span { margin-left:1rem; font:500 .9rem Arial,sans-serif; color:var(--muted) }
+  .save { display:flex; gap:.55rem; align-items:center; background:#ff453a; color:#100b0c; border:none; border-radius:2rem; padding:.62rem 1.12rem; line-height:1.5; font-family:inherit; font-size:.95rem; font-weight:600; cursor:pointer }
+  .save:hover { background:#ff766e; color:#100b0c }
+  a:hover,nav a:hover span { color:var(--accent) }
+  .sheet { padding-bottom:5rem; counter-reset:part }
+  .top { position:relative; isolation:isolate; overflow:hidden; padding:3.8rem 0 3rem; border-bottom:2px solid var(--accent) }
+  .photo { position:absolute; inset:0 0 0 auto; width:38%; height:100%; margin:0; background:radial-gradient(ellipse at bottom,#561b20,transparent 70%); z-index:-1 }
+  .photo img { height:112%; width:auto; margin:auto; position:relative; top:6%; left:50%; transform:translateX(-50%) }
+  h1 { font-size:clamp(2.6rem,5.8vw,4.6rem); line-height:1.25; letter-spacing:-.035em }
+  .latin { font:1.55rem/1.5 Anton,Impact,sans-serif; text-transform:uppercase; letter-spacing:.055em; color:var(--ink) }
+  .role { margin-top:.85rem; font-size:clamp(1.1rem,2vw,1.5rem) }
+  .contact { max-width:62%; color:var(--muted); font-size:.95rem }
+  section,.jobs,.jobs + .row { margin:0; padding:2.1rem 0; border:0; border-bottom:1px solid var(--line); counter-increment:part }
+  h2 { font-size:1.35rem; color:var(--ink) }
+  h2::before { content:counter(part,decimal-leading-zero) " /"; display:block; font:1rem/1.35 Anton,Impact,sans-serif; color:var(--accent); letter-spacing:.07em; margin-bottom:.35rem }
+  h3 { font-size:1.25rem }
+  .body { color:#d6cfd2 }
+  dt,h3,b { color:var(--ink) }
+  .skills { row-gap:.65rem }
+  .job { margin-top:2rem }
+  .job + .job { border-top:1px dashed var(--line); padding-top:2rem }
+  .when,.title { color:var(--accent) }
+  .tech { margin-top:.8rem; color:#9edaff }
+}
+@media screen and (max-width:52rem) {
+  .row { grid-template-columns:minmax(0,1fr); gap:1rem }
+  h2::before,.when span { display:inline; margin-right:.65rem }
+  .when span { margin-left:.7rem }
+  .contact { flex-direction:column }
+  .photo { width:42% }
+}
+@media screen and (max-width:40rem) {
+  nav span { display:none }
+  .top { padding:2rem 0 1.4rem }
+  .photo { position:static; float:right; width:29%; height:24vw; margin-left:.25rem }
+  h1 { font-size:7.5vw }
+  .latin { font-size:4.6vw }
+  .role { clear:both; padding-top:.7rem; margin:0 }
+  .contact { max-width:none; margin-top:.4rem }
+  .skills { grid-template-columns:1fr; gap:0 }
+  dd + dt { margin-top:.75rem }
+  section,.jobs,.jobs + .row { padding:1.5rem 0 }
+}
+@page { size:A4; margin:13mm 14mm }
+@media print {
+  html { font-size:10pt }
+  body { background:white; line-height:1.48 }
+  .sheet { max-width:none; margin:0; padding:0 }
+  .top { padding-bottom:.8rem; border-width:2px }
+  .photo { height:9rem; width:8rem; print-color-adjust:exact; -webkit-print-color-adjust:exact }
+  section { margin-top:1.2rem }
+  .jobs,.jobs + .row { padding-top:.85rem }
+  h2,h3,.title { break-after:avoid }
+  li,.tech,.job,section.row { break-inside:avoid }
+}
+
+

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- ชื่อในบรรทัด title จะเป็นชื่อไฟล์ตั้งต้นตอนบันทึก PDF -->
+<title>Pariwat Tiemsiri - Resume</title>
+<meta name="description" content="Full Stack Programmer ถนัด C# / .NET, Go และ SQL Server">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav><a href="portfolio.html">PARIWAT <span>↖ Portfolio</span></a>
+<a class="save" href="Pariwat-Tiemsiri.pdf" download data-goatcounter-click="download-pdf" data-goatcounter-title="ดาวน์โหลด PDF"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>ดาวน์โหลด PDF</a></nav>
+
+<main class="sheet">
+
+  <header class="top">
+    <div class="photo"><img src="pariwat.webp" width="900" height="967" alt="ปริวัฒน์ เทียมศิริ"></div>
+    <h1>ปริวัฒน์ เทียมศิริ</h1>
+    <p class="latin" lang="en">Pariwat Tiemsiri</p>
+    <p class="role">Full Stack Programmer</p>
+    <ul class="contact">
+      <!-- ถ้าจะใส่เบอร์โทร เพิ่มบรรทัด <li>เบอร์โทร</li> ตรงนี้ -->
+      <li><a href="mailto:pariwat.tiemsiri@gmail.com">pariwat.tiemsiri@gmail.com</a></li>
+      <li><a href="https://github.com/qillmo">github.com/qillmo</a></li>
+    </ul>
+  </header>
+
+  <section class="row">
+    <h2>สรุปประสบการณ์</h2>
+    <div class="body summary">
+      <p>มีประสบการณ์ประมาณ 10 ปีในการพัฒนาระบบค้าปลีก ระบบธนาคาร ระบบโรงพยาบาล และระบบติดตามรถ ถนัด C#, .NET, Go และ SQL Server พัฒนาได้ทั้ง API ไมโครเซอร์วิส เว็บไซต์ และแอปพลิเคชันมือถือ</p>
+      <p>มีประสบการณ์ปรับปรุงระบบขนาดใหญ่ให้ทำงานได้เร็วขึ้นและใช้ทรัพยากรน้อยลง รวมถึงเชื่อมต่อแอปพลิเคชันกับระบบขององค์กร เช่น SAP และ Microsoft Dynamics AX</p>
+    </div>
+  </section>
+
+  <section class="row">
+    <h2>ทักษะ</h2>
+    <dl class="body skills">
+      <dt>Backend</dt><dd>C#, .NET / ASP.NET Core, Go, Rust, Entity Framework, NestJS</dd>
+      <dt>Frontend</dt><dd>Angular, React, Next.js, TypeScript, JavaScript, HTML/CSS, Tailwind CSS</dd>
+      <dt>Mobile</dt><dd>React Native, Kotlin (Android)</dd>
+      <dt>ฐานข้อมูล</dt><dd>SQL Server, PostgreSQL, MySQL, MongoDB, Redis</dd>
+      <dt>Messaging และ API</dt><dd>Solace, Kafka, RabbitMQ, REST, GraphQL, WebSocket</dd>
+      <dt>DevOps และ Cloud</dt><dd>Docker, Kubernetes, Jenkins, Azure, Huawei Cloud, Grafana</dd>
+      <dt>Security</dt><dd>OAuth 2.0, JWT, Microsoft Entra ID</dd>
+    </dl>
+  </section>
+
+  <section class="jobs">
+    <h2>ประสบการณ์ทำงาน</h2>
+
+    <article class="row job">
+      <p class="when">2565 - ปัจจุบัน<span>Work from Home</span></p>
+      <div class="body">
+        <h3>สยามพิวรรธน์</h3>
+        <p class="title">Full Stack Programmer</p>
+        <ul>
+          <li>รวบรวมความต้องการจากผู้ใช้โดยตรงและนำมาออกแบบระบบ</li>
+          <li>ดูแลการทดสอบแนวคิดของระบบใหม่ (PoC) สอนงานสมาชิกในทีม และตรวจทานโค้ด</li>
+          <li>ดูแลระบบอีคอมเมิร์ซตั้งแต่การชำระเงินจนถึงการส่งข้อมูลเข้า SAP ลดจำนวนไมโครเซอร์วิสจาก <b>1,113 บริการในปี 2566 เหลือ 425 บริการในปี 2568</b> (ลดลงประมาณ 62%) โดยยังคงประสิทธิภาพเดิม</li>
+          <li>ร่วมกับทีม DevOps ปรับการใช้งาน Harbor จนเปลี่ยนจากแพ็กเกจรายเดือนมาใช้แพ็กเกจฟรีได้</li>
+          <li>ใช้ Go พัฒนาระบบดึงคำสั่งซื้อจาก ZORT และใช้ worker pool เพื่อประมวลผลหลายคำสั่งซื้อพร้อมกัน</li>
+          <li>พัฒนา Supplier Portal สำหรับจัดการเอกสารและสัญญาของคู่ค้า รวมถึง API ข้อมูลธนาคารและสาขา และระบบบันทึกการใช้งานที่ปิดบังข้อมูลสำคัญโดยอัตโนมัติ</li>
+          <li>พัฒนาหน้าเว็บค้นหาและแก้ไขข้อมูลร้านค้ากว่า 1,300 รายการ พร้อมซิงค์ข้อมูลสองทางระหว่าง SharePoint กับ PostgreSQL</li>
+          <li>พัฒนาแอป POS บน Android ด้วย Kotlin ให้รองรับบัตรของขวัญอิเล็กทรอนิกส์ การใช้เหรียญ VIZ Coin และการสแกนคิวอาร์โค้ดหรือบาร์โค้ดสมาชิก</li>
+          <li>ทดสอบแนวคิดการวิเคราะห์ความพึงพอใจของผู้ใช้ด้วย Azure Functions และ Azure AI Language</li>
+        </ul>
+        <p class="tech">เทคโนโลยี: C#, .NET, Go, Kotlin, PostgreSQL, SQL Server, MySQL, Solace, Docker, Kubernetes, Jenkins</p>
+      </div>
+    </article>
+
+    <article class="row job">
+      <p class="when">2563 - 2565<span>Hybrid</span></p>
+      <div class="body">
+        <h3>ธนาคารกรุงศรีอยุธยา</h3>
+        <p class="title">Full Stack Programmer</p>
+        <ul>
+          <li>พัฒนาระบบกระทบยอดรายการเดบิตและเครดิต สำหรับธุรกรรมในประเทศและต่างประเทศ ครอบคลุมการคำนวณค่าธรรมเนียมและภาษีมูลค่าเพิ่ม (VAT)</li>
+          <li>ใช้ React Native พัฒนาระบบจัดการพนักงานสำหรับใช้ภายในธนาคาร</li>
+          <li>ปรับปรุง API ให้ตอบสนองเร็วขึ้นและปรับโค้ดเดิมให้รองรับสถาปัตยกรรมใหม่</li>
+        </ul>
+        <p class="tech">เทคโนโลยี: Angular, .NET Core, React Native</p>
+      </div>
+    </article>
+
+    <article class="row job">
+      <p class="when">2561 - 2563<span>Onsite</span></p>
+      <div class="body">
+        <h3>CDG</h3>
+        <p class="title">Full Stack Programmer</p>
+        <ul>
+          <li>พัฒนาระบบติดตามรถที่เชื่อมต่อกับ GPS กล่องดำ และเซ็นเซอร์ภายในรถผ่าน TCP, UDP และ MQ</li>
+          <li>วิเคราะห์พฤติกรรมการขับขี่จากข้อมูลเซ็นเซอร์ เช่น การขับรถแบบกระชากและการใช้ความเร็วเกินกำหนด</li>
+          <li>จัดทำรายงานผลการประเมินรถและผู้ขับขี่ด้วย Crystal Reports</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="row job">
+      <p class="when">2559 - 2561<span>Onsite</span></p>
+      <div class="body">
+        <h3>Supreme</h3>
+        <p class="title">Full Stack Programmer</p>
+        <ul>
+          <li>พัฒนาระบบจัดการงานเภสัชกรรมที่เชื่อมต่อกับระบบสารสนเทศโรงพยาบาล (HIS) และเครื่องมือแพทย์หลายยี่ห้อ</li>
+          <li>พัฒนาระบบจัดยาและตรวจสอบการจ่ายยาอัตโนมัติ เพื่อช่วยเภสัชกรตรวจสอบความถูกต้องก่อนส่งมอบยาให้ผู้ป่วย</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section class="row">
+    <h2>ผลงานส่วนตัว</h2>
+    <div class="body projects">
+      <h3>เว็บขายสินค้าดิจิทัล <small>2568</small></h3>
+      <p>ร้านค้าออนไลน์พร้อมระบบชำระเงินและติดตามคำสั่งซื้อ</p>
+      <p class="tech">React, TypeScript, Supabase, Stripe</p>
+      <h3>เกมจับคู่การ์ดออนไลน์ <small>2569 - ปัจจุบัน</small></h3>
+      <p>รองรับผู้เล่นหลายคนแบบเรียลไทม์ มีการทดสอบอัตโนมัติกว่า 450 รายการ</p>
+      <p class="tech">TypeScript, Phaser, Colyseus, Express</p>
+    </div>
+  </section>
+
+  <section class="row">
+    <h2>การศึกษา</h2>
+    <div class="body">
+      <h3>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี <small>2553 - 2557</small></h3>
+      <p>วิทยาศาสตรบัณฑิต (วท.บ.) สาขาวิชาเทคโนโลยีมีเดีย</p>
+      <p>คณะครุศาสตร์อุตสาหกรรมและเทคโนโลยี</p>
+    </div>
+  </section>
+
+  <section class="row">
+    <h2>ภาษา</h2>
+    <dl class="body skills">
+      <dt>ไทย</dt><dd>ภาษาแม่</dd>
+      <dt>อังกฤษ</dt><dd>อ่านและเขียนได้ ฟังและสนทนาได้ในระดับพื้นฐาน</dd>
+    </dl>
+  </section>
+
+</main>
+<script src="stats.js"></script>
+</body>
+</html>

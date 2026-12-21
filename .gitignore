@@ -1,0 +1,12 @@
+# ไม่เอาอะไรขึ้นเลย ยกเว้นไฟล์ที่เว็บใช้จริงด้านล่าง
+# เพิ่มไฟล์ใหม่ให้เว็บเมื่อไร ต้องมาเพิ่มชื่อที่นี่ด้วย
+/*
+!/.gitignore
+!/index.html
+!/portfolio.html
+!/style.css
+!/portfolio.css
+!/portfolio.js
+!/stats.js
+!/pariwat.webp
+!/Pariwat-Tiemsiri.pdf
