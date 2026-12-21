@@ -130,9 +130,12 @@ details li::marker { color: var(--red); }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-top: 2rem; }
 .pair article { padding-top: 1.25rem; border-top: 3px solid var(--red); }
 
-#contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 30rem); gap: 2.5rem; align-items: center; padding-bottom: clamp(5rem, 10vw, 9rem); }
-.qr img { display: block; width: 100%; height: auto; }
-.qr figcaption { margin-top: .75rem; color: var(--muted); font-size: 1rem; text-align: center; }
+#contact { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2.5rem; align-items: center; padding-bottom: clamp(5rem, 10vw, 9rem); }
+/* 120px คือเล็กสุดที่ทดสอบแล้วสแกนได้ชัวร์ อย่าลดต่ำกว่านี้ */
+.qr img { display: block; width: 120px; height: auto; margin-inline: auto; }
+.qr figcaption { margin-top: .75rem; color: var(--muted); font-size: .9375rem; line-height: 1.6; text-align: center; }
+.qr a { text-underline-offset: .3em; }
+.qr a:hover { color: var(--red); }
 .contact { display: flex; flex-wrap: wrap; gap: .75rem 2.5rem; margin-top: 1.5rem; list-style: none; font-size: 1.25rem; }
 .contact a { text-underline-offset: .3em; }
 
@@ -168,7 +171,7 @@ details li::marker { color: var(--red); }
   .photo { position: relative; left: auto; top: auto; width: min(88vw, 30rem); margin: -13vw auto -3rem; translate: none; }
   .icons { margin-top: 2.5rem; }
   .field { gap: 1.25rem; }
-  .qr { width: min(100%, 26rem); margin-inline: auto; }
+  .qr { justify-self: start; }
   .work li, .skills div { grid-template-columns: minmax(0, 1fr); }
   summary { grid-template-columns: minmax(0, 1fr) 1.5rem; }
   .when { grid-column: 1 / -1; }
