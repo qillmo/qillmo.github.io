@@ -130,7 +130,9 @@ details li::marker { color: var(--red); }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-top: 2rem; }
 .pair article { padding-top: 1.25rem; border-top: 3px solid var(--red); }
 
-#contact { padding-bottom: clamp(5rem, 10vw, 9rem); }
+#contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 30rem); gap: 2.5rem; align-items: center; padding-bottom: clamp(5rem, 10vw, 9rem); }
+.qr img { display: block; width: 100%; height: auto; }
+.qr figcaption { margin-top: .75rem; color: var(--muted); font-size: 1rem; text-align: center; }
 .contact { display: flex; flex-wrap: wrap; gap: .75rem 2.5rem; margin-top: 1.5rem; list-style: none; font-size: 1.25rem; }
 .contact a { text-underline-offset: .3em; }
 
@@ -160,12 +162,13 @@ details li::marker { color: var(--red); }
 @media (max-width: 60rem) {
   .nav { gap: 1rem; justify-content: space-between; }
   .nav nav { display: none; }
-  .hero, .pair, .field { grid-template-columns: minmax(0, 1fr); }
+  .hero, .pair, .field, #contact { grid-template-columns: minmax(0, 1fr); }
   .giant { font-size: 21.5vw; word-spacing: normal; }
   .hero { min-height: 0; }
   .photo { position: relative; left: auto; top: auto; width: min(88vw, 30rem); margin: -13vw auto -3rem; translate: none; }
   .icons { margin-top: 2.5rem; }
   .field { gap: 1.25rem; }
+  .qr { width: min(100%, 26rem); margin-inline: auto; }
   .work li, .skills div { grid-template-columns: minmax(0, 1fr); }
   summary { grid-template-columns: minmax(0, 1fr) 1.5rem; }
   .when { grid-column: 1 / -1; }
