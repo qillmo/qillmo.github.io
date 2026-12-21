@@ -140,3 +140,21 @@ nav { display:none }
   .job li { margin-top:.18rem }
   .job b, .projects b { font-weight:700 }
 }
+@media screen {
+  nav .language { font:600 .94rem "IBM Plex Sans Thai",sans-serif; margin-left:auto; margin-right:1.2rem; text-decoration:underline; text-underline-offset:.28em }
+  html:lang(en) h1 { font-size:clamp(2rem,5vw,4.2rem) }
+}
+@media screen and (max-width:40rem) {
+  html:lang(en) h1 { font-size:7.25vw }
+  nav .language { margin-right:.8rem }
+  .save { font-size:.87rem; padding:.62rem .75rem }
+}
+@media print {
+  html:lang(en) { font-size:10pt }
+  html:lang(en) .contact { flex-direction:column; gap:0 }
+  html:lang(en) .job:nth-of-type(2) { break-before:page }
+}
+@media screen and (max-width:40rem) {
+  html:lang(en) .role { clear:none; font-size:4.35vw; padding-top:0 }
+  html:lang(en) .contact { clear:both; padding-top:1rem }
+}
