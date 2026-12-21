@@ -108,7 +108,7 @@ async function build(el) {
   const safety = setTimeout(() => reveal(el), 1800);   // เนื้อหาต้องขึ้นเสมอ แม้แอนิเมชันสะดุด
   const box = document.createElement('div');
   try {
-    await fly(cursor, target.x, target.y, 380);
+    await fly(cursor, target.x, target.y, 190);
     if (finished) throw 0;
     const r = rectOf(el);
     box.className = 'box';
@@ -116,10 +116,10 @@ async function build(el) {
     box.style.cssText = `left:${r.x}px;top:${r.y}px;width:${r.w}px;height:${r.h}px`;
     stage.prepend(box);
     const drag = box.animate([{ width: 0, height: 0 }, { width: r.w + 'px', height: r.h + 'px' }],
-      { duration: 320, easing: 'ease-out' });
-    await Promise.all([drag.finished, fly(cursor, r.x + r.w, r.y + r.h, 320)]);
+      { duration: 210, easing: 'ease-out' });
+    await Promise.all([drag.finished, fly(cursor, r.x + r.w, r.y + r.h, 210)]);
     reveal(el);
-    await box.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 420, delay: 180, fill: 'forwards' }).finished;
+    await box.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 220, delay: 60, fill: 'forwards' }).finished;
   } catch { /* ถูกข้าม */ }
   clearTimeout(safety);
   box.remove();
@@ -144,7 +144,7 @@ function guides() {
     stage.prepend(line);
     const flat = w === 1 ? 'scaleY(0)' : 'scaleX(0)';
     line.animate([{ transform: flat }, { transform: 'none' }], { duration: 500, easing: 'ease-out' });
-    line.animate([{ opacity: 0 }], { duration: 500, delay: 2300, fill: 'forwards' }).finished.then(() => line.remove(), () => {});
+    line.animate([{ opacity: 0 }], { duration: 500, delay: 520, fill: 'forwards' }).finished.then(() => line.remove(), () => {});
   }
 }
 
@@ -178,8 +178,12 @@ const watcher = new IntersectionObserver(entries => {
 }, { rootMargin: '0px 0px -8% 0px' });
 
 async function start() {
-  await Promise.race([document.fonts.ready, wait(1500)]);
-  if (calm.matches) return finish();
+  try {
+    if (sessionStorage.getItem('portfolio-seen')) return finish();
+    sessionStorage.setItem('portfolio-seen', '1');
+  } catch { /* Storage may be disabled. */ }
+  await Promise.race([document.fonts.ready, wait(150)]);
+  if (finished || calm.matches) return finish();
 
   setAlive(TOTAL);
   document.querySelectorAll('.icons li').forEach((li, i) => li.style.setProperty('--i', i % 3 + Math.floor(i / 3)));
@@ -191,10 +195,10 @@ async function start() {
   // เปิดมากลางหน้า (เช่น กดลิงก์ #journey) ไม่ต้องเล่นฉากเปิด
   if (scrollY < 80 && !location.hash) {
     skip.hidden = false;
-    await orbit(900);
+    await orbit(150);
     if (finished) return;
     guides();
-    await Promise.all(hero.map((el, i) => wait(i * 85).then(() => build(el))));
+    await Promise.all(hero.map((el, i) => wait(i * 18).then(() => build(el))));
     if (finished) return;
     skip.hidden = true;
   } else {
@@ -210,4 +214,4 @@ async function start() {
 skip.addEventListener('click', finish);
 calm.addEventListener('change', e => { if (e.matches) finish(); });
 addEventListener('beforeprint', finish);
-start();
+start().catch(finish);

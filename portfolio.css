@@ -191,3 +191,18 @@ details li::marker { color: var(--red); }
   .js [data-build] { clip-path: none; }
   body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+.actions { display:flex; flex-wrap:wrap; align-items:center; gap:.75rem 1rem; margin-top:1.25rem }
+.actions .button { margin:0 }
+.actions .pdf { font-size:.95rem; text-underline-offset:.3em }
+.actions .pdf:hover { color:var(--red) }
+.field strong, .field .delta { display:inline-block; vertical-align:middle }
+.delta { color:var(--red); margin-left:1rem; font-size:2rem }
+.field figcaption > span { display:block; margin-top:.6rem }
+.overview { margin-top:1.5rem; max-width:52rem }
+.overview p + p { margin-top:.5rem }
+.job-meta { list-style:none; margin-left:-1.125rem; color:var(--muted); font-size:.95rem }
+.pair small { display:block; color:var(--muted); font-size:.95rem; font-weight:400; margin:.35rem 0 }
+.flow { display:flex; align-items:center; justify-content:space-between; gap:.3rem; margin-top:1.25rem; padding:1.2rem .6rem; background:#151318; font-size:clamp(.8rem,1.3vw,1rem); text-align:center }
+.flow span { flex:1 }
+.flow i { font:1.5rem Arial,sans-serif; color:var(--red) }
+@media (prefers-reduced-motion:reduce) { .js [data-build].built { transition:none } }

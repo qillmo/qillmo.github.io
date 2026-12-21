@@ -21,7 +21,7 @@
     <a href="#journey">ประสบการณ์</a>
     <a href="#contact">ติดต่อ</a>
   </nav>
-  <a class="cv" href="index.html">เรซูเม่ / PDF</a>
+  <a class="cv" href="index.html">ดูเรซูเม่</a>
 </header>
 
 <main id="top">
@@ -30,11 +30,11 @@
     <p class="giant" aria-hidden="true"><span data-build>FULL STACK</span></p>
     <div class="photo"><img data-build src="pariwat.webp" width="900" height="967" alt="ปริวัฒน์ เทียมศิริ"></div>
     <div class="intro">
-      <h1 data-build>ปริวัฒน์ เทียมศิริ</h1>
-      <p class="latin" data-build lang="en">Pariwat Tiemsiri</p>
-      <p class="role" data-build>Full Stack Programmer</p>
-      <p class="lead" data-build>ประสบการณ์ประมาณ 10 ปี ในธุรกิจค้าปลีก ธนาคาร ระบบติดตามรถ และโรงพยาบาล</p>
-      <a class="button" href="#work" data-build>ดูงานที่ทำ</a>
+      <h1>ปริวัฒน์ เทียมศิริ</h1>
+      <p class="latin" lang="en">Pariwat Tiemsiri</p>
+      <p class="role">Full Stack Programmer</p>
+      <p class="lead">พัฒนาระบบองค์กรมาประมาณ 10 ปี<br>ถนัด C#, .NET, Go และ SQL Server</p>
+      <div class="actions"><a class="button" href="#work">ดูผลงาน</a><a class="pdf" href="Pariwat-Tiemsiri.pdf" download data-goatcounter-click="download-pdf" data-goatcounter-title="ดาวน์โหลด PDF">ดาวน์โหลด PDF ↓</a></div>
     </div>
     <ul class="icons" aria-label="เครื่องมือที่ใช้">
       <li data-build><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="" width="40" height="40"><span>C#</span></li>
@@ -50,50 +50,51 @@
   </section>
 
   <section id="work">
-    <h2 data-build>ระบบที่<em>ลงมือทำ</em></h2>
+    <h2 data-build>ระบบที่<em>พัฒนา</em></h2>
     <ul class="work">
       <li data-build>
-        <h3>คำสั่งซื้อจาก marketplace</h3>
-        <p>ระบบดึงคำสั่งซื้อที่ใช้ worker pool ประมวลผลพร้อมกันเพื่อเพิ่มความเร็ว</p>
+        <h3>คำสั่งซื้อจาก ZORT</h3>
+        <p>ใช้ Go พัฒนาระบบดึงคำสั่งซื้อจาก ZORT และใช้ worker pool เพื่อประมวลผลหลายคำสั่งซื้อพร้อมกัน</p>
         <p class="tech"><span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/go/go-original.svg" alt="" width="18" height="18">Go</span></p>
       </li>
       <li data-build>
         <h3>Supplier Portal</h3>
-        <p>เอกสารและสัญญาออนไลน์ เช่น API ข้อมูลหลัก และระบบบันทึกการใช้งานที่ปิดบังข้อมูลสำคัญอัตโนมัติ</p>
+        <p>พัฒนา Supplier Portal สำหรับจัดการเอกสารและสัญญาของคู่ค้า รวมถึง API ข้อมูลธนาคารและสาขา และระบบบันทึกการใช้งานที่ปิดบังข้อมูลสำคัญโดยอัตโนมัติ</p>
         <p class="tech"><span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="" width="18" height="18">C#</span> <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt="" width="18" height="18">.NET</span> <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="" width="18" height="18">PostgreSQL</span></p>
       </li>
       <li data-build>
         <h3>ข้อมูลร้านค้าบน SharePoint</h3>
-        <p>หน้าเว็บค้นหาและแก้ไขข้อมูลร้านค้า พร้อมระบบ sync สองทางกับ PostgreSQL กว่า 1,300 รายการ</p>
+        <p>พัฒนาหน้าเว็บค้นหาและแก้ไขข้อมูลร้านค้ากว่า <b>1,300 รายการ</b> พร้อมซิงค์ข้อมูลสองทางระหว่าง SharePoint กับ PostgreSQL</p>
         <p class="tech"><span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="" width="18" height="18">JavaScript</span> <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/go/go-original.svg" alt="" width="18" height="18">Go</span> <span>Microsoft Graph API</span></p>
       </li>
       <li data-build>
         <h3>แอป POS บน Android</h3>
-        <p>ส่วน Gift Card เหรียญสะสม และการสแกน QR / บาร์โค้ดสมาชิก สำหรับพนักงานขายในห้าง</p>
+        <p>พัฒนาแอป POS บน Android ด้วย Kotlin ให้รองรับบัตรของขวัญอิเล็กทรอนิกส์ การใช้เหรียญ VIZ Coin และการสแกนคิวอาร์โค้ดหรือบาร์โค้ดสมาชิก</p>
         <p class="tech"><span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/kotlin/kotlin-original.svg" alt="" width="18" height="18">Kotlin</span> <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/android/android-original.svg" alt="" width="18" height="18">Android SDK</span></p>
       </li>
       <li data-build>
         <h3>ย้าย container image ใน Harbor</h3>
-        <p>ร่วมกับทีม DevOps ย้าย image และเขียนโปรแกรม C# ดึงรายชื่อ repository ผ่าน Harbor API</p>
+        <p>ร่วมกับทีม DevOps ย้าย container image ใน Harbor และเขียนโปรแกรม C# ดึงรายชื่อ repository ผ่าน Harbor API</p>
         <p class="tech"><span>Harbor</span> <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="" width="18" height="18">Docker</span> <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/kubernetes/kubernetes-original.svg" alt="" width="18" height="18">Kubernetes</span></p>
       </li>
       <li data-build>
-        <h3>POC วิเคราะห์ความพึงพอใจด้วย AI</h3>
-        <p>วิเคราะห์ความคิดเห็นของผู้ใช้ทีละรายการ แล้วส่งแจ้งเตือนเข้า Microsoft Teams</p>
+        <h3>PoC วิเคราะห์ความพึงพอใจด้วย AI</h3>
+        <p>ทดลองวิเคราะห์ความพึงพอใจของผู้ใช้ด้วย Azure Functions และ Azure AI Language พร้อมแจ้งผลผ่าน Microsoft Teams</p>
         <p class="tech"><span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="" width="18" height="18">C#</span> <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/azure/azure-original.svg" alt="" width="18" height="18">Azure Functions</span> <span>Azure AI Language</span></p>
       </li>
     </ul>
     <figure class="field">
-      <canvas id="dots" data-build role="img" aria-label="จุด 1,113 จุดแทน service เดิม เหลือสว่าง 425 จุด"></canvas>
+      <canvas id="dots" data-build role="img" aria-label="ไมโครเซอร์วิส 1,113 บริการ เหลือ 425 บริการ"></canvas>
       <figcaption data-build>
         <strong id="count">425</strong>
-        <span>service ที่เหลือจาก 1,113 ในระบบ E-commerce และ POS ลดลงราว 62% โดยประสิทธิภาพไม่ลดลง (หนึ่งจุดคือหนึ่ง service)</span>
+        <b class="delta">−62%</b>
+        <span>ดูแลระบบอีคอมเมิร์ซตั้งแต่การชำระเงินจนถึงการส่งข้อมูลเข้า SAP ลดจำนวนไมโครเซอร์วิสจาก <b>1,113 บริการในปี 2566 เหลือ 425 บริการในปี 2568 (ลดลงประมาณ 62%)</b> โดยยังคงประสิทธิภาพเดิม</span>
       </figcaption>
     </figure>
   </section>
 
   <section id="skills">
-    <h2 data-build>เครื่องมือ<em>ที่ใช้</em></h2>
+    <h2 data-build>ทักษะและ<em>เทคโนโลยี</em></h2>
     <dl class="skills">
       <div data-build><dt>Backend</dt><dd>C#, .NET / ASP.NET Core, Go, Rust, Entity Framework, NestJS</dd></div>
       <div data-build><dt>Frontend</dt><dd>Angular, React, Next.js, TypeScript, JavaScript, HTML/CSS, Tailwind CSS</dd></div>
@@ -107,36 +108,52 @@
 
   <section id="journey">
     <h2 data-build>เส้นทาง<em>การทำงาน</em></h2>
+    <div class="overview" data-build>
+      <p>มีประสบการณ์ประมาณ 10 ปีในการพัฒนาระบบค้าปลีก ระบบธนาคาร ระบบโรงพยาบาล และระบบติดตามรถ ถนัด <b>C#, .NET, Go และ SQL Server</b> พัฒนาได้ทั้ง API ไมโครเซอร์วิส เว็บไซต์ และแอปพลิเคชันมือถือ</p>
+      <p>ปรับปรุงระบบขนาดใหญ่ให้ทำงานเร็วขึ้นและใช้ทรัพยากรน้อยลง พร้อมเชื่อมต่อระบบกับ SAP และ Microsoft Dynamics AX</p>
+    </div>
     <div class="journey">
-      <details open data-build>
+      <details data-build>
         <summary><span class="when">2565 - ปัจจุบัน</span><span class="where">สยามพิวรรธน์</span></summary>
         <ul>
-          <li>ออกแบบระบบ และเก็บความต้องการจากผู้ใช้โดยตรง</li>
-          <li>ดูแล POC ระบบและสอนงานทีม พร้อมรีวิวโค้ด</li>
-          <li>ดูแล microservice ของระบบ E-commerce และ POS ตั้งแต่ขั้นตอนคิดเงินจนถึงส่งข้อมูลเข้า SAP</li>
+          <li class="job-meta">Full Stack Programmer · Work from Home</li>
+          <li>รวบรวมความต้องการจากผู้ใช้โดยตรงและนำมาออกแบบระบบ</li>
+          <li>ดูแลการทดสอบแนวคิดของระบบใหม่ (PoC) สอนงานสมาชิกในทีม และตรวจทานโค้ด</li>
+          <li>ดูแลระบบอีคอมเมิร์ซตั้งแต่การชำระเงินจนถึงการส่งข้อมูลเข้า SAP ลดจำนวนไมโครเซอร์วิสจาก <b>1,113 บริการในปี 2566 เหลือ 425 บริการในปี 2568 (ลดลงประมาณ 62%)</b> โดยยังคงประสิทธิภาพเดิม</li>
+          <li>ร่วมกับทีม DevOps ย้าย container image ใน Harbor และเขียนโปรแกรม C# ดึงรายชื่อ repository ผ่าน Harbor API</li>
+          <li>ใช้ Go พัฒนาระบบดึงคำสั่งซื้อจาก ZORT และใช้ worker pool เพื่อประมวลผลหลายคำสั่งซื้อพร้อมกัน</li>
+          <li>พัฒนา Supplier Portal สำหรับจัดการเอกสารและสัญญาของคู่ค้า รวมถึง API ข้อมูลธนาคารและสาขา และระบบบันทึกการใช้งานที่ปิดบังข้อมูลสำคัญโดยอัตโนมัติ</li>
+          <li>พัฒนาหน้าเว็บค้นหาและแก้ไขข้อมูลร้านค้ากว่า <b>1,300 รายการ</b> พร้อมซิงค์ข้อมูลสองทางระหว่าง SharePoint กับ PostgreSQL</li>
+          <li>พัฒนาแอป POS บน Android ด้วย Kotlin ให้รองรับบัตรของขวัญอิเล็กทรอนิกส์ การใช้เหรียญ VIZ Coin และการสแกนคิวอาร์โค้ดหรือบาร์โค้ดสมาชิก</li>
+          <li>ทดลองวิเคราะห์ความพึงพอใจของผู้ใช้ด้วย Azure Functions และ Azure AI Language พร้อมแจ้งผลผ่าน Microsoft Teams</li>
+          <li class="job-meta">เทคโนโลยี: C#, .NET, Go, Kotlin, PostgreSQL, SQL Server, MySQL, Solace, Docker, Kubernetes, Jenkins, JavaScript, Microsoft Graph API, Android SDK, Harbor</li>
         </ul>
       </details>
       <details data-build>
         <summary><span class="when">2563 - 2565</span><span class="where">ธนาคารกรุงศรีอยุธยา</span></summary>
         <ul>
-          <li>พัฒนาระบบกระทบยอดรายการเดบิตและเครดิต ทั้งธุรกรรมในประเทศและต่างประเทศ รวมค่าธรรมเนียมและ VAT</li>
-          <li>พัฒนาระบบบริหารจัดการพนักงานสำหรับใช้งานภายในธนาคารด้วย React Native</li>
-          <li>ปรับปรุงความเร็วของ API และย้ายโค้ดจากเวอร์ชันเดิมไปยังสถาปัตยกรรมใหม่</li>
+          <li class="job-meta">Full Stack Programmer · Hybrid</li>
+          <li>พัฒนาระบบกระทบยอดรายการเดบิตและเครดิต สำหรับธุรกรรมในประเทศและต่างประเทศ ครอบคลุมการคำนวณค่าธรรมเนียมและภาษีมูลค่าเพิ่ม (VAT)</li>
+          <li>ใช้ React Native พัฒนาระบบจัดการพนักงานสำหรับใช้ภายในธนาคาร</li>
+          <li>ปรับปรุง API ให้ตอบสนองเร็วขึ้นและปรับโค้ดเดิมให้รองรับสถาปัตยกรรมใหม่</li>
+          <li class="job-meta">เทคโนโลยี: Angular, .NET Core, React Native</li>
         </ul>
       </details>
       <details data-build>
         <summary><span class="when">2561 - 2563</span><span class="where">CDG</span></summary>
         <ul>
-          <li>พัฒนาระบบติดตามรถที่เชื่อมต่อกับ GPS กล่องดำ และเซ็นเซอร์ภายในรถ ผ่าน TCP, UDP และ MQ</li>
-          <li>วิเคราะห์พฤติกรรมการขับขี่จากข้อมูลเซ็นเซอร์ เช่น การขับกระชาก และการใช้ความเร็วเกินกำหนด</li>
-          <li>จัดทำรายงานประเมินรถและผู้ขับขี่ด้วย Crystal Reports</li>
+          <li class="job-meta">Full Stack Programmer · Onsite</li>
+          <li>พัฒนาระบบติดตามรถที่เชื่อมต่อกับ GPS กล่องดำ และเซ็นเซอร์ภายในรถผ่าน TCP, UDP และ MQ</li>
+          <li>วิเคราะห์พฤติกรรมการขับขี่จากข้อมูลเซ็นเซอร์ เช่น การขับขี่ที่ไม่ราบรื่นและการใช้ความเร็วเกินกำหนด</li>
+          <li>จัดทำรายงานผลการประเมินรถและผู้ขับขี่ด้วย Crystal Reports</li>
         </ul>
       </details>
       <details data-build>
         <summary><span class="when">2559 - 2561</span><span class="where">Supreme</span></summary>
         <ul>
+          <li class="job-meta">Full Stack Programmer · Onsite</li>
           <li>พัฒนาระบบจัดการงานเภสัชกรรมที่เชื่อมต่อกับระบบสารสนเทศโรงพยาบาล (HIS) และเครื่องมือแพทย์หลายยี่ห้อ</li>
-          <li>พัฒนาระบบจัดยาและตรวจสอบการจ่ายยาอัตโนมัติ เพื่อช่วยเภสัชกรในการจ่ายยาให้ผู้ป่วย</li>
+          <li>พัฒนาระบบจัดยาและตรวจสอบการจ่ายยาอัตโนมัติ เพื่อช่วยเภสัชกรตรวจสอบความถูกต้องก่อนส่งมอบยาให้ผู้ป่วย</li>
         </ul>
       </details>
       <details data-build>
@@ -146,20 +163,23 @@
         </ul>
       </details>
     </div>
+    <dl class="skills" aria-label="ภาษา"><div data-build><dt>ไทย</dt><dd>ภาษาแม่</dd></div><div data-build><dt>อังกฤษ</dt><dd>อ่านและเขียนได้ ฟังและสนทนาได้ในระดับพื้นฐาน</dd></div></dl>
   </section>
 
   <section>
     <h2 data-build>โปรเจกต์<em>ส่วนตัว</em></h2>
     <div class="pair">
       <article data-build>
-        <h3>เกมจับคู่การ์ดออนไลน์</h3>
-        <p>เล่นหลายคนแบบเรียลไทม์ มีชุดทดสอบอัตโนมัติกว่า 450 รายการ</p>
-        <p class="tech">TypeScript, Phaser, Colyseus, Express</p>
+        <h3>เกมจับคู่การ์ดออนไลน์ <small>2569 - ปัจจุบัน</small></h3>
+      <p>รองรับผู้เล่นหลายคนแบบเรียลไทม์ มีการทดสอบอัตโนมัติกว่า <b>450 รายการ</b></p>
+      <p class="tech">TypeScript, Phaser, Colyseus, Express</p>
+        <div class="flow" aria-label="แผนภาพการทำงาน"><span>ผู้เล่น</span><i aria-hidden="true">↔</i><span>Colyseus</span><i aria-hidden="true">↔</i><span>ผู้เล่น</span></div>
       </article>
       <article data-build>
-        <h3>เว็บขายสินค้าดิจิทัล</h3>
-        <p>ร้านค้าออนไลน์พร้อมระบบชำระเงินและติดตามคำสั่งซื้อ</p>
-        <p class="tech">React, TypeScript, Supabase, Stripe</p>
+        <h3>เว็บขายสินค้าดิจิทัล <small>2568</small></h3>
+      <p>ร้านค้าออนไลน์พร้อมระบบชำระเงินและติดตามคำสั่งซื้อ</p>
+      <p class="tech">React, TypeScript, Supabase, Stripe</p>
+        <div class="flow" aria-label="แผนภาพการทำงาน"><span>เลือกสินค้า</span><i aria-hidden="true">→</i><span>ชำระเงิน</span><i aria-hidden="true">→</i><span>ติดตามคำสั่งซื้อ</span></div>
       </article>
     </div>
   </section>
@@ -171,7 +191,8 @@
     <ul class="contact" data-build>
       <li><a href="mailto:pariwat.tiemsiri@gmail.com">pariwat.tiemsiri@gmail.com</a></li>
       <li><a href="https://github.com/qillmo">github.com/qillmo</a></li>
-      <li><a href="index.html">เปิดเรซูเม่ และบันทึกเป็น PDF</a></li>
+      <li><a href="index.html">ดูเรซูเม่</a></li>
+      <li><a class="pdf" href="Pariwat-Tiemsiri.pdf" download data-goatcounter-click="download-pdf" data-goatcounter-title="ดาวน์โหลด PDF">ดาวน์โหลด PDF ↓</a></li>
     </ul>
     </div>
     <figure class="qr" data-build>

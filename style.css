@@ -131,3 +131,12 @@ nav { display:none }
 }
 
 
+@page {
+  @bottom-left { content:"Pariwat Tiemsiri"; font:9pt Arial,sans-serif; color:#555 }
+  @bottom-right { content:counter(page) " / " counter(pages); font:9pt Arial,sans-serif; color:#555 }
+}
+@media print {
+  .contact { font-size:9pt; column-gap:1rem }
+  .job li { margin-top:.18rem }
+  .job b, .projects b { font-weight:700 }
+}
